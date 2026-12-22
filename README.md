@@ -14,13 +14,13 @@
 
 ### 💫 About Me
 
-- 💻 I'm a **Full Stack Engineer** who loves building modern, interactive, and scalable web apps  
-- 🎨 I specialize in **Framer Motion**, **GSAP**, and **Three.js** to create visually stunning experiences  
-- 📚 Currently deep-diving into **Data Structures & Algorithms (DSA)**  
-- 🤖 Passionate about **Artificial Intelligence**, **Machine Learning**, and creative tech  
-- 🌱 Lifelong learner who believes in *building to learn and learning to build*  
-- 💬 Ask me about **React**, **Next.js**, **Node.js**, **Framer**, **GSAP**, or **Three.js**
+I'm Gurukant, a full-stack developer focused on backend engineering, AI agents and workflow automation.
 
+Previously a Full Stack Developer Intern at HirexIT. I build applications involving API integrations, automated workflows, payment systems and cloud-based processing.
+
+Currently exploring reliable AI agents, financial automation and distributed backend systems.
+
+Primary stack — Python, FastAPI, TypeScript, Node.js, PostgreSQL, Redis, Docker and Google Cloud.
 ---
 
 ### 🧠 Tech Stack
